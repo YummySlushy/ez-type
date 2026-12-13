@@ -2,116 +2,160 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#111827">
-  <title>EZ Type - Download</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b1b">
+  <meta name="description" content="EZ Auto Type is a neon-styled desktop typing utility with adjustable pace, pauses, and simulated corrections.">
+  <title>EZ Auto Type — Find your flow</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="nav-wrap">
-    <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="EZ Type home">
-        <span class="brand-mark">EZ</span>
-        <span>EZ Type</span>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="EZ Auto Type home">
+        <span class="brand-icon" aria-hidden="true">EZ</span>
+        <span>EZ <b>Auto Type</b></span>
       </a>
-      <div class="nav-actions">
-        <a class="text-link" href="#features">Features</a>
-        <button class="nav-button buy-button" type="button">Get EZ Type</button>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#details">Details</a>
+        <button class="button button-small purchase-trigger" type="button" aria-haspopup="dialog">
+          Get the app <span aria-hidden="true">↗</span>
+        </button>
       </div>
     </nav>
   </header>
 
-  <main id="top">
+  <main id="home">
     <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> Available for desktop</p>
-        <h1>Type less.<br><em>Do more.</em></h1>
-        <p class="hero-description">EZ Type makes everyday typing faster, simpler, and more comfortable. Download it once and make every session feel effortless.</p>
-        <div class="purchase-row">
-          <button class="primary-button buy-button" type="button">
-            Buy EZ Type
-            <span aria-hidden="true">→</span>
-          </button>
-          <span class="guarantee">Secure checkout · Instant access</span>
+      <img class="hero-art" src="sunset.gif" alt="" aria-hidden="true">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> A desktop typing utility</p>
+          <h1>Find your<br><span>typing flow.</span></h1>
+          <p class="hero-description">Set your rhythm, choose how it feels, and send prepared text to the active window with EZ Auto Type.</p>
+          <div class="hero-actions">
+            <button class="button purchase-trigger" type="button" aria-haspopup="dialog">
+              Get EZ Auto Type <span aria-hidden="true">↗</span>
+            </button>
+            <span class="price-note">A$5.99 <i>·</i> one-time price</span>
+          </div>
+          <p class="availability"><span aria-hidden="true">✦</span> Sales and downloads are not live yet</p>
         </div>
-      </div>
 
-      <div class="app-preview" aria-label="EZ Type application preview">
-        <div class="window-bar">
-          <div class="window-dots"><i></i><i></i><i></i></div>
-          <span>EZ Type</span>
-          <button type="button" aria-label="More options">•••</button>
-        </div>
-        <div class="preview-body">
-          <p class="preview-label">QUICK TYPE</p>
-          <div class="input-card">
-            <p>Meeting <span class="cursor"></span></p>
-            <div class="suggestion">
-              <span><b>M</b> meeting notes</span>
-              <kbd>Enter</kbd>
+        <div class="product-window reveal" aria-label="Illustration of the EZ Auto Type interface">
+          <div class="window-top">
+            <div class="window-lights" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span>⚡ &nbsp;EZ AUTO TYPE</span>
+            <span class="window-menu" aria-hidden="true">•••</span>
+          </div>
+          <div class="window-content">
+            <div class="window-heading">
+              <span class="spark" aria-hidden="true">⚡</span>
+              <div><b>NEURAL AUTO TYPE CORE</b><small>HUMAN INPUT SIMULATION / BUILD 2.4</small></div>
             </div>
-          </div>
-          <div class="preview-status">
-            <span><i></i> Ready</span>
-            <span>Today, 10:24 AM</span>
+            <div class="sample-text">Type or paste your text here<span class="caret" aria-hidden="true"></span></div>
+            <div class="meter-row"><span>SPEED MATRIX</span><b>72%</b></div>
+            <div class="meter"><i style="--level:72%"></i></div>
+            <div class="meter-row"><span>THINK PAUSES</span><b>18%</b></div>
+            <div class="meter"><i style="--level:18%"></i></div>
+            <div class="window-controls"><span>▶ &nbsp;START TYPING</span><span>■ &nbsp;STOP</span></div>
+            <div class="window-foot"><span><i></i> READY</span><span>ESC TO STOP</span></div>
           </div>
         </div>
       </div>
+      <a class="scroll-cue" href="#features"><span></span> SCROLL TO EXPLORE</a>
     </section>
 
-    <section class="proof" aria-label="Product benefits">
-      <p>Built for focused work</p>
-      <div><strong>Fast</strong><span>Quick by design</span></div>
-      <div><strong>Simple</strong><span>No steep learning curve</span></div>
-      <div><strong>Private</strong><span>Runs on your device</span></div>
+    <section class="ticker" aria-label="App highlights">
+      <div class="ticker-inner">
+        <span>YOUR PACE</span><b>✳</b><span>YOUR FLOW</span><b>✳</b><span>YOUR WORDS</span><b>✳</b>
+        <span>YOUR PACE</span><b>✳</b><span>YOUR FLOW</span><b>✳</b><span>YOUR WORDS</span><b>✳</b>
+      </div>
     </section>
 
-    <section class="features" id="features">
-      <div class="section-heading">
-        <p class="eyebrow"><span></span> Why EZ Type</p>
-        <h2>Small app. Big difference.</h2>
+    <section class="features section shell" id="features">
+      <div class="section-intro reveal">
+        <p class="eyebrow"><span class="status-dot"></span> Made to feel different</p>
+        <h2>More control.<br><span>Less monotony.</span></h2>
+        <p>Fine-tune a typing session to match the pace and personality you want.</p>
       </div>
       <div class="feature-grid">
-        <article>
-          <span class="feature-number">01</span>
-          <h3>Stay in the flow</h3>
-          <p>Keep your hands on the keyboard and move through your work without unnecessary interruptions.</p>
+        <article class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true">01</span>
+          <h3>Dial in your rhythm</h3>
+          <p>Adjust speed, pauses, punctuation timing, and other details with simple controls.</p>
         </article>
-        <article>
-          <span class="feature-number">02</span>
-          <h3>Easy to learn</h3>
-          <p>Start with a clean interface and spend less time configuring and more time getting things done.</p>
+        <article class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true">02</span>
+          <h3>Choose your style</h3>
+          <p>Try a personality preset, then shape the settings to suit your own session.</p>
         </article>
-        <article>
-          <span class="feature-number">03</span>
-          <h3>Made for repetition</h3>
-          <p>Turn repeated typing into a quicker, more consistent part of your everyday workflow.</p>
+        <article class="feature-card reveal">
+          <span class="feature-icon" aria-hidden="true">03</span>
+          <h3>Stay in control</h3>
+          <p>A short countdown gives you time to select the destination. Press Escape to stop output.</p>
         </article>
       </div>
     </section>
 
-    <section class="final-cta">
-      <p>Ready when you are.</p>
-      <h2>Make typing EZ.</h2>
-      <button class="primary-button buy-button" type="button">Get EZ Type <span aria-hidden="true">→</span></button>
+    <section class="how section" id="details">
+      <div class="how-inner shell">
+        <div class="how-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> Simple by design</p>
+          <h2>Set it up.<br><span>Let it flow.</span></h2>
+          <p>EZ Auto Type is a Python desktop app that sends the text you provide as keyboard input after a three-second countdown.</p>
+          <ol class="steps">
+            <li><span>01</span><div><b>Prepare your text</b><small>Type or paste it into the app.</small></div></li>
+            <li><span>02</span><div><b>Set your controls</b><small>Adjust speed, pauses, and simulated corrections.</small></div></li>
+            <li><span>03</span><div><b>Choose the target</b><small>Click the destination during the countdown. Escape stops typing.</small></div></li>
+          </ol>
+        </div>
+        <aside class="notice-card reveal">
+          <span class="notice-icon" aria-hidden="true">!</span>
+          <p class="eyebrow">Before you use it</p>
+          <h3>Know where your text goes.</h3>
+          <p>The app sends keystrokes to whichever window is active when typing starts. Check the destination first, and use Escape to stop.</p>
+          <div class="notice-line"><span>APP TYPE</span><b>Python desktop app</b></div>
+          <div class="notice-line"><span>REQUIREMENT</span><b>Python + keyboard package</b></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="offer section shell" id="buy">
+      <div class="offer-card reveal">
+        <div class="offer-copy">
+          <p class="eyebrow"><span class="status-dot"></span> One-time purchase</p>
+          <h2>Make typing<br><span>your own.</span></h2>
+          <p>One purchase for the EZ Auto Type Python desktop app.</p>
+        </div>
+        <div class="offer-action">
+          <p class="price">A$5.99 <span>AUD · once</span></p>
+          <button class="button purchase-trigger" type="button" aria-haspopup="dialog">
+            Buy EZ Auto Type <span aria-hidden="true">↗</span>
+          </button>
+          <small>Checkout and secure downloads are still being set up.</small>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <a class="brand" href="#top"><span class="brand-mark">EZ</span><span>EZ Type</span></a>
-    <p>© <span id="year"></span> EZ Type</p>
+  <footer class="footer shell">
+    <a class="brand" href="#home"><span class="brand-icon" aria-hidden="true">EZ</span><span>EZ <b>Auto Type</b></span></a>
+    <p>© <span id="year"></span> EZ Auto Type <span class="footer-separator">·</span> Made for your flow</p>
+    <a class="back-top" href="#home">BACK TO TOP ↑</a>
   </footer>
 
-  <dialog id="checkout-dialog" class="checkout-dialog">
-    <button class="dialog-close" type="button" aria-label="Close checkout">×</button>
-    <p class="eyebrow"><span></span> Secure checkout</p>
-    <h2>Get EZ Type</h2>
-    <p class="dialog-copy">Connect a Stripe Payment Link to replace this setup step. Do not place the application file in this public website.</p>
-    <a id="checkout-link" class="primary-button" href="#" role="button">Continue to checkout</a>
-    <small>GitHub Pages cannot securely deliver files behind a paywall by itself.</small>
+  <dialog class="purchase-dialog" id="purchase-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close dialog">×</button>
+    <div class="dialog-mark" aria-hidden="true">EZ</div>
+    <p class="eyebrow"><span class="status-dot"></span> Purchase setup</p>
+    <h2 id="dialog-title">Almost ready.</h2>
+    <p class="dialog-copy">This public preview is not accepting payments yet, and it cannot verify bank transfers or protect app downloads. No payment will be taken and no file will be unlocked.</p>
+    <div class="dialog-status"><span></span> Checkout is not active</div>
+    <button class="button dialog-done" type="button">Got it</button>
+    <small>For a real paywall, add a private backend and keep the app file in private storage.</small>
   </dialog>
 
   <script src="script.js"></script>
