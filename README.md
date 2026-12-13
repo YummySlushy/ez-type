@@ -1,4 +1,4 @@
-# EZ Auto Type storefront
+# EZ Auto Type
 
 A static GitHub Pages storefront for the EZ Auto Type Python desktop app. The page uses the supplied sunset GIF and is designed to work without an external font service.
 
